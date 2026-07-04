@@ -106,5 +106,5 @@ git push -u origin main
 ---
 
 ## 👩‍💻 Developer
-**Tuba** — B.S. Software Engineering, Jinnah University for Women, Karachi  
+**Tuba Naeem** — B.S. Software Engineering, Jinnah University for Women, Karachi  
 Semester Project — Web Development
