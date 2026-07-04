@@ -1,0 +1,323 @@
+/* ============================================================
+   COFFEE TIME — UNIFIED THEME CSS
+   Logo Palette:  Espresso #21120A | Mahogany #4b2d16
+                  Caramel #806040  | Amber #c8913a
+                  Cream #f3e8e8    | Latte #e8d5c0
+   ============================================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,600;1,400&display=swap');
+@import url("https://cdn.jsdelivr.net/npm/bootstrap-icons@1.8.1/font/bootstrap-icons.css");
+
+/* ── RESET ── */
+*, *::before, *::after {
+    margin: 0; padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+:root {
+    --espresso:   #21120A;
+    --mahogany:   #4b2d16;
+    --caramel:    #806040;
+    --amber:      #c8913a;
+    --cream:      #f3e8e8;
+    --latte:      #e8d5c0;
+    --gold:       #f0c878;
+
+    --grad-nav:      linear-gradient(120deg, #21120A 0%, #4b2d16 55%, #806040 100%);
+    --grad-body:     linear-gradient(160deg, #f3e8e8 0%, #e8d5c0 100%);
+    --grad-dark:     linear-gradient(135deg, #21120A 0%, #4b2d16 100%);
+    --grad-btn:      linear-gradient(135deg, #806040, #c8913a);
+    --grad-btn-h:    linear-gradient(135deg, #c8913a, #f0c878);
+    --grad-card:     linear-gradient(145deg, #fff8f3 0%, #f3e8e8 100%);
+    --grad-accent:   linear-gradient(90deg, #c8913a 0%, #f0c878 50%, #c8913a 100%);
+    --grad-footer:   linear-gradient(180deg, #21120A 0%, #180d07 100%);
+    --grad-banner:   linear-gradient(135deg, #4b2d16 0%, #806040 100%);
+    --shadow-warm:   0 6px 28px rgba(33,18,10,.18);
+    --shadow-card:   0 4px 18px rgba(128,96,64,.15);
+    --shadow-hover:  0 12px 36px rgba(33,18,10,.28);
+}
+
+/* ── BODY ── */
+body {
+    background: var(--grad-body);
+    min-height: 100vh;
+    color: var(--espresso);
+}
+
+/* ── NAVBAR ── */
+nav.responsivenav {
+    position: sticky !important;
+    top: 0;
+    z-index: 1000;
+    width: 100%;
+    height: auto !important;
+    background: var(--grad-nav) !important;
+    box-shadow: 0 3px 16px rgba(33,18,10,.45);
+    border-bottom: 2px solid rgba(200,145,58,.35);
+}
+
+nav .nav-bar {
+    background: transparent !important;
+    background-color: transparent !important;
+    max-width: 100% !important;
+    width: 100% !important;
+    padding: 8px 30px !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    height: auto !important;
+}
+
+.nav-links li .nava {
+    color: var(--cream) !important;
+    font-weight: 500;
+    letter-spacing: .04em;
+    padding: 8px 14px !important;
+    border-radius: 8px;
+    transition: background .25s, color .25s;
+}
+.nav-links li .nava:hover,
+.nav-links li .nava.active {
+    background: var(--grad-btn) !important;
+    color: var(--espresso) !important;
+    border-radius: 8px !important;
+}
+
+/* mobile sidebar */
+@media (max-width: 790px) {
+    nav .menu {
+        background: var(--grad-nav) !important;
+    }
+}
+
+/* ── ACCENT DIVIDER ── */
+.accent-bar {
+    height: 3px;
+    width: 100%;
+    background: var(--grad-accent);
+    border: none;
+    margin: 0;
+    display: block;
+}
+
+/* ── PAGE BANNER (heading strip) ── */
+.page-banner {
+    background: var(--grad-banner) !important;
+    padding: 28px 30px;
+    text-align: center;
+}
+.page-banner h1 {
+    color: var(--cream) !important;
+    font-family: 'Playfair Display', serif;
+    font-size: 2.2rem;
+    letter-spacing: .08em;
+    margin: 0;
+}
+
+/* ── TICKER ── */
+.ticker-wrap {
+    background: var(--grad-banner) !important;
+    color: var(--cream) !important;
+}
+.ticker-label {
+    background: var(--espresso) !important;
+    color: var(--amber) !important;
+}
+
+/* ── WELCOME DARK SECTION ── */
+.welcome-section {
+    background: var(--grad-nav) !important;
+    position: relative;
+}
+.welcome-section::after {
+    content: '';
+    position: absolute; bottom: 0; left: 0; right: 0;
+    height: 3px;
+    background: var(--grad-accent);
+}
+
+/* ── CARDS ── */
+.card {
+    background: var(--grad-card) !important;
+    border: 1.5px solid rgba(200,145,58,.22) !important;
+    border-radius: 14px !important;
+    box-shadow: var(--shadow-card);
+    transition: transform .3s, box-shadow .3s, border-color .3s;
+}
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: var(--shadow-hover) !important;
+    border-color: var(--amber) !important;
+}
+.card-title { color: var(--espresso) !important; text-align: center; font-weight: 700; }
+
+/* ── TESTIMONIAL DARK BAND ── */
+.facultycards {
+    background: var(--grad-dark) !important;
+    position: relative;
+    padding-top: 60px !important;
+    padding-bottom: 60px !important;
+}
+.facultycards::before {
+    content: ''; position: absolute; top: 0; left: 0; right: 0;
+    height: 3px; background: var(--grad-accent);
+}
+.facultycards .card {
+    background: var(--grad-card) !important;
+}
+.card .content .img img {
+    border: 3px solid var(--caramel) !important;
+}
+
+/* ── PARALLAX ── */
+.parallax {
+    background: linear-gradient(rgba(33,18,10,.85), rgba(75,45,22,.6)),
+                url('img/pexels-afta-putta-gunawan-683039.jpg') center/cover fixed !important;
+    color: var(--cream) !important;
+}
+.parallax .box {
+    border-bottom: 4px solid var(--amber) !important;
+    color: var(--cream) !important;
+}
+
+/* ── BUTTONS ── */
+.btn-coffee, .btn-primary {
+    background: var(--grad-btn) !important;
+    border: none !important;
+    color: var(--espresso) !important;
+    font-weight: 600 !important;
+    border-radius: 30px !important;
+    padding: 10px 28px !important;
+    box-shadow: var(--shadow-warm);
+    cursor: pointer;
+    transition: background .3s, transform .2s, box-shadow .3s;
+}
+.btn-coffee:hover, .btn-primary:hover {
+    background: var(--grad-btn-h) !important;
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-hover);
+}
+
+/* sign-in button override */
+.sign-in {
+    background: var(--grad-btn) !important;
+    border: none !important;
+    color: var(--espresso) !important;
+    border-radius: 30px !important;
+    font-weight: 600 !important;
+    padding: 8px 24px !important;
+    cursor: pointer;
+}
+.sign-in:hover {
+    background: var(--grad-btn-h) !important;
+    transform: translateY(-2px);
+}
+
+/* ── FOOTER CTA BAND ── */
+.footer-cta {
+    background: var(--grad-dark) !important;
+    text-align: center;
+    padding: 20px;
+    color: var(--cream);
+}
+
+/* ── FOOTER BODY ── */
+.footerimg {
+    background: var(--grad-footer) !important;
+    color: var(--latte) !important;
+    border-top: 3px solid var(--amber);
+}
+.footer-bottom {
+    background: var(--espresso) !important;
+    border-top: 1px solid rgba(200,145,58,.2);
+}
+.footercontactus { color: var(--latte) !important; }
+.footercontactus:hover { color: var(--amber) !important; }
+.footerlinks { color: var(--latte) !important; }
+.footerlinks:hover { color: var(--amber) !important; }
+
+/* ── CONTACT FORM CONTAINER ── */
+.contact-form-wrap {
+    background: var(--grad-dark) !important;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: var(--shadow-hover);
+}
+
+/* ── FORM INPUTS ── */
+.form-control, input[type="text"], input[type="email"],
+input[type="password"], input[type="number"], select, textarea {
+    background: rgba(255,252,248,.9) !important;
+    border: 1.5px solid rgba(128,96,64,.3) !important;
+    border-radius: 8px !important;
+    color: var(--espresso) !important;
+}
+.form-control:focus {
+    border-color: var(--amber) !important;
+    box-shadow: 0 0 0 3px rgba(200,145,58,.2) !important;
+    outline: none !important;
+}
+.form-label, label { color: var(--cream) !important; font-weight: 500; }
+
+/* form inside dark container label stay white */
+.contact-form-wrap label, .contact-form-wrap .form-label { color: var(--cream) !important; }
+
+/* ── REGISTRATION PAGE ── */
+.reg-box {
+    background: var(--grad-card);
+    border: 1.5px solid rgba(200,145,58,.25);
+    border-radius: 18px;
+    box-shadow: var(--shadow-hover);
+    padding: 48px 40px;
+    max-width: 460px;
+    margin: 0 auto;
+}
+.reg-box label, .reg-box .form-label { color: var(--espresso) !important; }
+.reg-box .form-text { color: var(--caramel) !important; }
+
+/* ── NEWS BOX ── */
+.news-box-header {
+    background: var(--grad-banner) !important;
+    color: var(--cream) !important;
+    border-radius: 8px 8px 0 0;
+    padding: 16px;
+    font-style: italic;
+    text-align: center;
+}
+
+/* ── ABOUT PAGE SECTIONS ── */
+.about-text-section {
+    background: var(--grad-body);
+    padding: 40px 0;
+}
+
+/* ── CAMPUS / BRANCH SECTION ── */
+.campuses {
+    padding: 30px 40px !important;
+}
+.campuses h5 { color: var(--mahogany) !important; }
+
+/* ── SECTION HEADING ── */
+.section-heading {
+    font-family: 'Playfair Display', serif;
+    color: var(--espresso) !important;
+    position: relative;
+    display: inline-block;
+    padding-bottom: 8px;
+}
+.section-heading::after {
+    content: '';
+    position: absolute; bottom: 0; left: 0;
+    width: 60px; height: 3px;
+    background: var(--grad-btn);
+    border-radius: 2px;
+}
+
+/* ── SCROLLBAR ── */
+::-webkit-scrollbar { width: 7px; }
+::-webkit-scrollbar-track { background: var(--latte); }
+::-webkit-scrollbar-thumb { background: var(--grad-btn); border-radius: 4px; }
+
+/* ── SELECTION ── */
+::selection { background: var(--amber); color: var(--espresso); }

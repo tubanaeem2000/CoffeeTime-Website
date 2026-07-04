@@ -1,0 +1,35 @@
+/* shared.css — common nav/footer styles for all pages */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+* { margin:0; padding:0; box-sizing:border-box; font-family:'Poppins',sans-serif; }
+body { background: linear-gradient(160deg, #f3e8e8 0%, #e8d5c0 100%); min-height:100vh; }
+nav { height:auto; width:100%; z-index:1000; }
+nav .nav-bar { height:auto; max-width:100%; width:100%; padding:10px 30px; display:flex; align-items:center; justify-content:space-between; }
+nav .nav-bar .sidebarOpen { color:#f3e8e8; font-size:25px; padding:5px; cursor:pointer; display:none; }
+.menu .logo-toggle { display:none; }
+.nav-bar .nav-links { display:flex; align-items:center; list-style:none; gap:4px; }
+.nav-links li { list-style:none; }
+.nav-links li .nava { font-size:16px; font-weight:500; color:#f3e8e8; text-decoration:none; padding:8px 14px; border-radius:8px; transition:background .25s,color .25s; }
+.footer-cta { text-align:center; padding:24px 20px; background:linear-gradient(135deg,#21120A,#4b2d16)!important; border-bottom:1px solid rgba(200,145,58,.2); }
+.footer-cta h5 { color:#f3e8e8; margin-bottom:10px; }
+.footer-cta p { color:#e8d5c0; font-size:13px; margin:6px 0 0; }
+.footer-body { background:linear-gradient(180deg,#21120A 0%,#180d07 100%); color:#e8d5c0; padding:40px 30px 20px; }
+.footer-bottom { background:#180d07; padding:18px 30px; border-top:1px solid rgba(200,145,58,.15); }
+.footer-bottom p { color:#888; margin:0; font-size:13px; }
+.footercontactus { color:#e8d5c0; text-decoration:none; display:block; margin-bottom:10px; }
+.footercontactus:hover { color:#c8913a; }
+.footerlinks { color:#e8d5c0; text-decoration:none; display:block; margin-bottom:8px; }
+.footerlinks:hover { color:#c8913a; }
+.foricon a { border:none!important; margin-right:8px; }
+.bi-facebook{color:#3b5998;font-size:22px;} .bi-twitter{color:#00acee;font-size:22px;} .bi-youtube{color:#FF0000;font-size:22px;}
+.bi-instagram{font-size:22px;background:linear-gradient(to bottom,#E1306C,#FD1D1D);-webkit-background-clip:text;-webkit-text-fill-color:transparent;}
+.page-banner { background:linear-gradient(135deg,#4b2d16 0%,#806040 100%)!important; padding:28px 30px; text-align:center; }
+.page-banner h1 { color:#f3e8e8!important; font-size:2rem; letter-spacing:.08em; margin:0; }
+@media(max-width:790px){
+  nav .nav-bar .sidebarOpen{display:block;}
+  .menu{position:fixed;height:100%;width:300px;left:-100%;top:0;padding:20px;z-index:100;transition:left .4s ease;}
+  nav.active .menu{left:0;}
+  .menu .logo-toggle{display:flex;align-items:center;justify-content:space-between;width:100%;}
+  .logo-toggle .siderbarClose{color:#f3e8e8;font-size:24px;cursor:pointer;}
+  .nav-bar .nav-links{flex-direction:column;padding-top:30px;gap:0;}
+  .nav-links li .nava{display:block;margin-top:10px;font-size:18px;}
+}
